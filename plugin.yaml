@@ -1,0 +1,6 @@
+name: GSD Skills
+description: Milestone-driven project execution framework with phase-based planning, wave-based parallel execution, goal-backward verification, and persistent debugging.
+version: 1.0.0
+settings_sections: []
+per_project_config: true
+per_agent_config: false
